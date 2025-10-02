@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="outer">
+        <div class="middle">
+
+        <div class="inner">
+            <div class="score">
+                <h2>Team A</h2>
+                <h1 id="Ascore">0</h1>
+                <button class="dec-btn" onclick="dec('Ascore')">-1</button>
+            </div>
+            <div class="btn-outer">
+            <button onclick="incOneA()">+1</button><button onclick="incTwoeA()">+2</button><button onclick="incThreeeA()">+3</button><button onclick="reset('Ascore')" style="background-color: red;">Reset</button>
+            </div>
+        </div>
+              <div class="inner">
+            <div class="score">
+                  <h2>Team B</h2>
+                <h1 id="Bscore">0</h1>
+               <button class="dec-btn" onclick="dec('Bscore')">-1</button>
+            </div>
+            <div class="btn-outer">
+            <button onclick="incOneB()">+1</button><button onclick="incTwoB()">+2</button><button onclick="incThrB()">+3</button><button onclick="reset('Bscore')" style="background-color: red;">Reset</button>
+            </div>
+        </div>
+    </div>
+  <script src="./script.js"></script>
+</body>
+</html>
